@@ -1,0 +1,13 @@
+# Leer los datos ingresados por el usuario
+num_payasos = int(input("Introduce el número de payasos vendidos: "))
+num_munecas = int(input("Introduce el número de muñecas vendidas: "))
+
+# Definir los pesos unitarios en gramos
+PESO_PAYASO = 112
+PESO_MUNECA = 75
+
+# Calcular el peso total
+peso_total = (num_payasos * PESO_PAYASO) + (num_munecas * PESO_MUNECA)
+
+# Mostrar el resultado en pantalla
+print(f"\nEl peso total del paquete a enviar es: {peso_total} gramos.")
